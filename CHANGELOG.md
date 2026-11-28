@@ -2,6 +2,7 @@
 All notable changes to this package will be documented in this file.
 
 - Corrected the MIT license copyright holder and year
+- Upgraded the packages
 
 ## 0.2.1
 - Update README branding to JalaliX - MUI and bump golden parity to `@jalalix/typescript` 0.9.0
